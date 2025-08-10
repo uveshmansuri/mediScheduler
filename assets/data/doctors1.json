@@ -1,0 +1,67 @@
+[
+  {
+    "name": "Dr. Priya Mehra",
+    "image": "https://img.freepik.com/free-photo/portrait-3d-female-doctor_23-2151107332.jpg",
+    "year_exp": 3,
+    "clinic_name": "Care & Cure Clinic",
+    "clinic_location": "Andheri West, Mumbai",
+    "days" : "Mon,Tue,Web,Fri,Sat",
+    "timings": "9AM–1PM",
+    "specialization": "Family Physician",
+    "clinic_charge": 600,
+    "home_visit_charge": 1000,
+    "mobile": "9876543210"
+  },
+  {
+    "name": "Dr. Rajeev Nair",
+    "image": "https://img.freepik.com/free-photo/portrait-3d-male-doctor_23-2151107221.jpg",
+    "year_exp": 3,
+    "clinic_name": "Lotus ENT Centre",
+    "clinic_location": "Koramangala, Bengaluru",
+    "days" : "Mon,Tue,Web,Fri,Sat",
+    "timings": "10AM–2PM",
+    "specialization": "ENT Specialist",
+    "clinic_charge": 900,
+    "home_visit_charge": 1600,
+    "mobile": "9845001234"
+  },
+  {
+    "name": "Dr. Kavita Sharma",
+    "image": "https://img.freepik.com/free-photo/portrait-3d-female-doctor_23-2151107240.jpg",
+    "year_exp": 3,
+    "clinic_name": "Tiny Tots Pediatrics",
+    "clinic_location": "Salt Lake, Kolkata",
+    "days" : "Mon,Tue,Web,Fri,Sat",
+    "timings": "11AM–3PM",
+    "specialization": "Pediatrician",
+    "clinic_charge": 750,
+    "home_visit_charge": 1300,
+    "mobile": "9830012345"
+  },
+  {
+    "name": "Dr. Arjun Verma",
+    "image": "https://img.freepik.com/free-photo/portrait-3d-male-doctor_23-2151107311.jpg",
+    "year_exp": 3,
+    "clinic_name": "Heart Care Hospital",
+    "clinic_location": "Sector 18, Noida",
+    "days" : "Mon,Tue,Web,Fri,Sat",
+    "timings": "8AM–12PM",
+    "specialization": "Cardiologist",
+    "clinic_charge": 1200,
+    "home_visit_charge": 2000,
+    "mobile": "9873009876"
+  },
+  {
+    "name": "Dr. Sneha Iyer",
+    "image": "https://img.freepik.com/premium-photo/female-doctor-with-glasses-stethoscope-her-neck_772720-9027.jpg",
+    "year_exp": 3,
+    "clinic_name": "SkinGlow Dermatology",
+    "clinic_location": "Anna Nagar, Chennai",
+    "days" : "Mon,Tue,Web,Fri,Sat",
+    "timings": "PM–6PM",
+    "specialization": "Dermatologist",
+    "clinic_charge": 850,
+    "home_visit_charge": 1400,
+    "mobile": "9962112345"
+  }
+]

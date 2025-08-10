@@ -1,0 +1,107 @@
+[
+  {
+    "symptom": "Fever",
+    "icon": "assets/images/fever.png",
+    "related_specializations": ["Pediatrician", "Family Physician"]
+  },
+
+  {
+    "symptom": "Headache",
+    "icon": "assets/images/headache.png",
+    "related_specializations": ["Family Physician", "Pediatrician"]
+  },
+
+  {
+    "symptom": "Sore Throat",
+    "icon": "assets/images/sore_throat.png",
+    "related_specializations": ["Pediatrician", "Family Physician"]
+  },
+
+  {
+    "symptom": "Chest Pain",
+    "icon": "assets/images/chest_pain.png",
+    "related_specializations": ["Cardiologist", "Family Physician"]
+  },
+
+  {
+    "symptom": "Rashes",
+    "icon": "assets/images/rash.png",
+    "related_specializations": ["Dermatologist", "Pediatrician", "Family Physician"]
+  },
+
+  {
+    "symptom": "Dizziness",
+    "icon": "assets/images/dizziness.png",
+    "related_specializations": ["Family Physician","Cardiologist"]
+  },
+
+  {
+    "symptom": "Abdominal Pain",
+    "icon": "assets/images/abdominal_pain.png",
+    "related_specializations": ["Family Physician","Gynecologist"]
+  },
+
+  {
+    "symptom": "Fatigue",
+    "icon": "assets/images/fatigue.png",
+    "related_specializations": ["Family Physician", "Pediatrician", "Endocrinologist"]
+  },
+
+  {
+    "symptom": "Toothache",
+    "icon": "assets/images/toothache.png",
+    "related_specializations": ["Dentist","Family Physician"]
+  },
+
+  {
+    "symptom": "Dry Eyes",
+    "icon": "assets/images/dry_eyes.png",
+    "related_specializations": ["Ophthalmologist"]
+  },
+
+  {
+    "symptom": "Bleeding Gums",
+    "icon": "assets/images/bleeding_gums.png",
+    "related_specializations": ["Dentist"]
+  },
+
+  {
+    "symptom": "Blurred Vision",
+    "icon": "assets/images/blurred_vision.png",
+    "related_specializations": ["Ophthalmologist"]
+  },
+
+  {
+    "symptom": "Swelling",
+    "icon": "assets/images/swelling.png",
+    "related_specializations": ["Orthopedics", "Family Physician" ]
+  },
+  {
+    "symptom": "Thyroid",
+    "icon": "assets/images/thyroid.png",
+    "related_specializations": ["Family Physician","Endocrinologist"]
+  },
+  {
+    "symptom": "Fracture",
+    "icon": "assets/images/fracture.png",
+    "related_specializations": ["Orthopedics"]
+  },
+
+  {
+    "symptom": "Hormonal Imbalances",
+    "icon": "assets/images/hormonal_imbalances.png",
+    "related_specializations": ["Gynecologist","Endocrinologist"]
+  },
+
+  {
+    "symptom": "Irregular Periods",
+    "icon": "assets/images/irregular_periods.png",
+    "related_specializations": ["Gynecologist", "Endocrinologist"]
+  },
+
+  {
+    "symptom": "Joint Pain",
+    "icon": "assets/images/joint_pain.png",
+    "related_specializations": ["Family Physician", "Orthopedics"]
+  }
+]

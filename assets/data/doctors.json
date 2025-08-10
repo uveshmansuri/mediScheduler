@@ -1,0 +1,564 @@
+[
+  {
+    "name": "Lior Braskin",
+    "image": "https://img.freepik.com/free-photo/portrait-3d-male-doctor_23-2151107519.jpg",
+    "year_exp": 12,
+    "clinic_name": "StrideCare Bone & Joint Clinic",
+    "clinic_location": "417/A5, Coral Ridge Complex, Willow Park",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Thursday",
+      "Saturday",
+      "Sunday"
+    ],
+    "timings": "9:00 AM - 12:30 PM",
+    "specialization": "Orthopedics",
+    "clinic_charge": 520.0,
+    "mobile": "9445566778"
+  },
+  {
+    "name": "Torian Kelvik",
+    "image": "https://img.freepik.com/premium-photo/man-with-stethoscope-his-neck-is-shown_644690-102005.jpg",
+    "year_exp": 11,
+    "clinic_name": "ClearSkin Dermatology Center",
+    "clinic_location": "Flat 18C, Aurora Gardens, Beacon Sector",
+    "days": [
+      "Monday",
+      "Wednesday",
+      "Friday",
+      "Saturday"
+    ],
+    "timings": "3:00 PM - 6:30 PM",
+    "specialization": "Dermatologist",
+    "clinic_charge": 600.0,
+    "mobile": "7788996655"
+  },
+  {
+    "name": "Nora Elmond",
+    "image": "https://img.freepik.com/premium-photo/doctor-image-background_630796-541.jpg",
+    "year_exp": 6,
+    "clinic_name": "LittleCare Children Clinic",
+    "clinic_location": "7, Blossom Residency, Sector E3, Cloudspire Colony",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Thursday",
+      "Saturday"
+    ],
+    "timings": "10:00 AM - 1:30 PM",
+    "specialization": "Pediatrician",
+    "clinic_charge": 230.0,
+    "mobile": "7332211445"
+  },
+  {
+    "name": "Lunara D'Vis",
+    "image": "https://img.freepik.com/premium-photo/illustration-beautiful-female-doctor-wearing-stethoscope-white-background-4_976128-54.jpg",
+    "year_exp": 12,
+    "clinic_name": "Radiance Skin Clinic",
+    "clinic_location": "Flat 104, Green Palm Residency, Sector B9",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Saturday"
+    ],
+    "timings": "1:00 PM - 5:00 PM",
+    "specialization": "Dermatologist",
+    "clinic_charge": 620.0,
+    "mobile": "9988776655"
+  },
+  {
+    "name": "Talia Mersin",
+    "image": "https://img.freepik.com/premium-photo/professional-grace-vector-illustration-beautiful-young-lady-doctor_1106493-27723.jpg",
+    "year_exp": 12,
+    "clinic_name": "CareNest Women's Center",
+    "clinic_location": "25, Ivory Towers, Blossom Road, Sector Y7",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Friday",
+      "Sunday"
+    ],
+    "timings": "10:00 AM - 2:00 PM",
+    "specialization": "Gynecologist",
+    "clinic_charge": 550.0,
+    "mobile": "8009001122"
+  },
+  {
+    "name": "Jorik Venlor",
+    "image": "https://img.freepik.com/premium-photo/cartoon-man-with-stethoscope-hospital-generative-ai_974533-29496.jpg",
+    "year_exp": 14,
+    "clinic_name": "WellLife Family Practice",
+    "clinic_location": "House 102, Maple Ridge Enclave, Sector E12",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "timings": "1:00 PM - 4:00 PM",
+    "specialization": "Family Physician",
+    "clinic_charge": 480.0,
+    "mobile": "9093344556"
+  },
+  {
+    "name": "Darian Voskar",
+    "image": "https://img.freepik.com/free-photo/portrait-3d-male-doctor_23-2151107221.jpg",
+    "year_exp": 6,
+    "clinic_name": "Evercare Medical Hub",
+    "clinic_location": "Sector 8, Harmony Plaza, Block C-21, Nexora Town",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Thursday",
+      "Friday",
+      "Sunday"
+    ],
+    "timings": "9:00 AM - 1:00 PM",
+    "specialization": "Family Physician",
+    "clinic_charge": 150.0,
+    "mobile": "9998887766"
+  },
+  {
+    "name": "Zayden Torell",
+    "image": "https://img.freepik.com/free-photo/portrait-3d-male-doctor_23-2151106734.jpg",
+    "year_exp": 4,
+    "clinic_name": "Heart of Health Family Clinic",
+    "clinic_location": "Flat 302, Azure Hills, Pine View Road, Sector L",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "timings": "2:00 PM - 5:00 PM",
+    "specialization": "Family Physician",
+    "clinic_charge": 180.0,
+    "mobile": "7766554433"
+  },
+  {
+    "name": "Elric Zandar",
+    "image": "https://img.freepik.com/premium-photo/cute-cartoon-boy-with-doctor-cloth-3d-character-clear-white-backgroung_862994-73091.jpg",
+    "year_exp": 12,
+    "clinic_name": "BrightCare Dental Hub",
+    "clinic_location": "Apt 6F, Solaris Residency, Moonlight Square",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Thursday",
+      "Saturday",
+      "Sunday"
+    ],
+    "timings": "9:30 AM - 11:30 AM",
+    "specialization": "Dentist",
+    "clinic_charge": 460.0,
+    "mobile": "8444556677"
+  },
+  {
+    "name": "Alaric Fenlow",
+    "image": "https://img.freepik.com/free-photo/portrait-3d-male-doctor_23-2151107407.jpg",
+    "year_exp": 2,
+    "clinic_name": "AvenueCare General Health Center",
+    "clinic_location": "Unit 9, Skyline Residency, Nova Sector 4",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Saturday",
+      "Sunday"
+    ],
+    "timings": "11:00 AM - 2:00 PM",
+    "specialization": "Family Physician",
+    "clinic_charge": 120.0,
+    "mobile": "8882223344"
+  },
+  {
+    "name": "Zenia Bralor",
+    "image": "https://img.freepik.com/free-photo/portrait-3d-male-doctor_23-2151106862.jpg",
+    "year_exp": 7,
+    "clinic_name": "PulsePoint Dental Care",
+    "clinic_location": "Shop 12, Pearl District Plaza, Riverfront Phase 4",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "timings": "3:00 PM - 7:00 PM",
+    "specialization": "Dentist",
+    "clinic_charge": 320.0,
+    "mobile": "7778889900"
+  },
+  {
+    "name": "Eryk Dazmor",
+    "image": "https://img.freepik.com/free-photo/portrait-3d-male-doctor_23-2151107212.jpg",
+    "year_exp": 9,
+    "clinic_name": "MotherCare Women\u00e2\u20ac\u2122s & Child Clinic",
+    "clinic_location": "Plot 42B, Eastern Rise, Magnolia Avenue",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Friday",
+      "Saturday"
+    ],
+    "timings": "10:30 AM - 1:30 PM",
+    "specialization": "Pediatrician",
+    "clinic_charge": 510.0,
+    "mobile": "8877553322"
+  },
+  {
+    "name": "Keiran Dralyn",
+    "image": "https://img.freepik.com/free-photo/portrait-3d-male-doctor_23-2151107311.jpg",
+    "year_exp": 17,
+    "clinic_name": "Bright Kids Health Center",
+    "clinic_location": "Plot 12A, Creekview Heights, Bloom Lane",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Friday",
+      "Sunday"
+    ],
+    "timings": "10:00 AM - 2:00 PM",
+    "specialization": "Pediatrician",
+    "clinic_charge": 570.0,
+    "mobile": "7771112233"
+  },
+  {
+    "name": "Elira Montes",
+    "image": "https://img.freepik.com/premium-photo/3d-render-cartoon-character-caucasian-woman-doctor-wears-glasses-uniform-medical-clip-art-isolated-blue-violet-background-health-care-consultation-medical-science_1254992-230290.jpg",
+    "year_exp": 4,
+    "clinic_name": "Nova Bone Orthopedic Center",
+    "clinic_location": "13/B, Meadows Villa, Lakewood Drive, Briscent Town, Zip 110678",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "timings": "8:00 AM - 11:00 AM",
+    "specialization": "Orthopedics",
+    "clinic_charge": 180.0,
+    "mobile": "9091234567"
+  },
+  {
+    "name": "Liana Kessari",
+    "image": "https://img.freepik.com/free-photo/portrait-3d-female-doctor_23-2151107332.jpg",
+    "year_exp": 5,
+    "clinic_name": "Sunrise Dental Care Clinic",
+    "clinic_location": "Block 42, Zenith Tower, Northville Sector 5, Zip 654321",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "timings": "10:00 AM - 1:00 PM",
+    "specialization": "Dentist",
+    "clinic_charge": 345.0,
+    "mobile": "9991112233"
+  },
+  {
+    "name": "Calen Virel",
+    "image": "https://img.freepik.com/premium-photo/folkinspired-flat-style-illustration_1106493-543897.jpg",
+    "year_exp": 7,
+    "clinic_name": "FlexPoint Bone Health Center",
+    "clinic_location": "Block C3, Zenith Valley Plaza, Sunrose Lane, Zip 780912",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Friday",
+      "Sunday"
+    ],
+    "timings": "10:00 AM - 1:00 PM",
+    "specialization": "Orthopedics",
+    "clinic_charge": 375.0,
+    "mobile": "8112233445"
+  },
+  {
+    "name": "Mirella Senic",
+    "image": "https://img.freepik.com/premium-photo/expressive-young-doctor-looking-camera-office_1079721-1650.jpg",
+    "year_exp": 9,
+    "clinic_name": "Spectrum Gyn & Wellness",
+    "clinic_location": "Flat 304, Silverline Mansion, Eastwood Phase 2, Zip 901244",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Friday",
+      "Saturday"
+    ],
+    "timings": "2:00 PM - 6:00 PM",
+    "specialization": "Gynecologist",
+    "clinic_charge": 450.0,
+    "mobile": "9994445566"
+  },
+  {
+    "name": "Verona Telys",
+    "image": "https://img.freepik.com/free-photo/portrait-3d-female-doctor_23-2151107248.jpg",
+    "year_exp": 2,
+    "clinic_name": "Bloom Inclusive Gynecology",
+    "clinic_location": "77/8C, Coral Heights Complex, Skylane Street",
+    "days": [
+      "Monday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "timings": "10:30 AM - 2:00 PM",
+    "specialization": "Gynecologist",
+    "clinic_charge": 140.0,
+    "mobile": "8886667788"
+  },
+  {
+    "name": "Renzo Marvik",
+    "image": "https://img.freepik.com/premium-photo/medical-authority-3d-portrait-male-doctor_1106493-71207.jpg",
+    "year_exp": 20,
+    "clinic_name": "HeartBloom Cardiac Care",
+    "clinic_location": "Suite 4A, Gardenia Greens, Bloom Sector",
+    "days": [
+      "Monday",
+      "Wednesday",
+      "Friday",
+      "Saturday"
+    ],
+    "timings": "8:30 AM - 11:30 AM",
+    "specialization": "Cardiologist",
+    "clinic_charge": 850.0,
+    "mobile": "9001102200"
+  },
+  {
+    "name": "Jasmin Elkara",
+    "image": "https://img.freepik.com/premium-photo/female-doctor-with-glasses-stethoscope-her-neck_772720-9027.jpg",
+    "year_exp": 6,
+    "clinic_name": "Smile & Care Kids Clinic",
+    "clinic_location": "91/7, Nova Residency, Sector Alpha 3, Berryscape City, Zip 320945",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "timings": "9:30 AM - 12:30 PM",
+    "specialization": "Pediatrician",
+    "clinic_charge": 260.0,
+    "mobile": "7773334455"
+  },
+  {
+    "name": "Myra Khan",
+    "image": "https://img.freepik.com/premium-vector/pixar-studios-style-features-image-happy-young-malay-woman-student-doctor_992397-20644.jpg",
+    "year_exp": 2,
+    "clinic_name": "BrightSmile Dental Studio",
+    "clinic_location": "A-12, Maple Square, Serenity Block, Northhollow, Zip 444109",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Saturday"
+    ],
+    "timings": "9:00 AM - 12:00 PM",
+    "specialization": "Dentist",
+    "clinic_charge": 190.0,
+    "mobile": "9331122445"
+  },
+  {
+    "name": "Rhea Vornik",
+    "image": "https://img.freepik.com/free-photo/portrait-3d-female-doctor_23-2151107240.jpg",
+    "year_exp": 15,
+    "clinic_name": "Healthy Roots Clinic",
+    "clinic_location": "Plot 23B, Greenlane Avenue, Windcrest Block 7, Zip 786452",
+    "days": [
+      "Tuesday",
+      "Wednesday",
+      "Friday",
+      "Saturday"
+    ],
+    "timings": "11:00 AM - 4:00 PM",
+    "specialization": "Gynecologist",
+    "clinic_charge": 550.0,
+    "mobile": "8882223344"
+  },
+  {
+    "name": "Nerina Vostel",
+    "image": "https://img.freepik.com/premium-photo/photo-young-professional-geneticist_1077802-128535.jpg",
+    "year_exp": 10,
+    "clinic_name": "NovaCare Heart Institute",
+    "clinic_location": "C-45, Orchid Apartments, Hilltown, Sector Z, Zip 761203",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "timings": "4:00 PM - 8:00 PM",
+    "specialization": "Cardiologist",
+    "clinic_charge": 680.0,
+    "mobile": "8443322110"
+  },
+
+  {
+    "name": "Sergio Merkina",
+    "image": "https://img.freepik.com/free-photo/portrait-doctor-cartoon-style_23-2151134049.jpg",
+    "year_exp":8,
+    "clinic_name": "Dermavita Skin Health Center",
+    "clinic_location": "23B Solar Crescent, Floor 2, East District, Glantria",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Friday",
+      "Saturday"
+    ],
+    "timings": "9:30 AM - 1:00 PM",
+    "specialization": "Dermatologist",
+    "clinic_charge": 385.0,
+    "mobile": "70546329877"
+  },
+  {
+    "name": "Rio D'suza",
+    "image": "https://img.freepik.com/free-photo/rendering-anime-doctor-job_23-2151151778.jpg",
+    "year_exp": 2,
+    "clinic_name": "Veralyn Children’s Wellness Center",
+    "clinic_location": "78 Elmora Avenue, Block C1, Sector 6, Brivora",
+    "days": ["Monday", "Tuesday", "Thursday", "Friday", "Saturday"],
+    "timings": "10:00 AM - 1:00 PM",
+    "specialization": "Pediatrician",
+    "clinic_charge": 135.0,
+    "mobile": "83738264"
+  },
+  {
+    "name": "Uvesh Mansuri",
+    "image": "https://img.freepik.com/premium-photo/poster-boy-with-stethoscope-it_981829-19273.jpg",
+    "year_exp": 3,
+    "clinic_name": "USM Heart Health Centre",
+    "clinic_location": "479/7A, Nova Vents Plaza, Midtown Cross, Zindara",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Thursday",
+      "Saturday",
+      "Sunday"
+    ],
+    "timings": "11:00 AM - 3:00 PM",
+    "specialization": "Cardiologist",
+    "clinic_charge": 350.0,
+    "mobile": "+919012345678"
+  },
+
+  {
+    "name": "Revia Kalon",
+    "image": "https://img.freepik.com/premium-photo/nurse-character-figurine_1169216-3157.jpg",
+    "year_exp": 3,
+    "clinic_name": "CuraCare Orthopedic Clinic",
+    "clinic_location": "27 Harmony Heights, Wellness Block, Sector 5, Elaria City",
+    "days": ["Tuesday", "Thursday", "Saturday", "Sunday"],
+    "timings": "10:00 AM - 1:30 PM",
+    "specialization": "Orthopedics",
+    "clinic_charge": 220.0,
+    "mobile": "797123965"
+  },
+  {
+    "name": "Siala Mernis",
+    "image": "https://img.freepik.com/premium-vector/experienced-latin-middle-age-female-pharmacist-scientist-pharmacy-setting_1322553-101099.jpg",
+    "year_exp": 18,
+    "clinic_name": "SkinCare Dermatology Clinic",
+    "clinic_location": "102 Garden Street, Greenview Tower, Floor 3, Vintora",
+    "days": ["Monday", "Wednesday", "Friday", "Saturday"],
+    "timings": "9:00 AM - 12:00 PM",
+    "specialization": "Dermatologist",
+    "clinic_charge": 580.0,
+    "mobile": "8562930174"
+  },
+
+  {
+    "name": "Selene Arvon",
+    "image": "https://img.freepik.com/premium-photo/woman-medical-doctor-icon_1254992-232965.jpg",
+    "year_exp": 9,
+    "clinic_name": "EndoBalance Clinic",
+    "clinic_location": "23 Metabo Street, Hormona Block, Floor 3, Velaris City",
+    "days": ["Tuesday", "Thursday", "Friday", "Saturday"],
+    "timings": "10:00 AM - 1:30 PM",
+    "specialization": "Endocrinologist",
+    "clinic_charge": 470.0,
+    "mobile": "8873049211"
+  },
+  {
+    "name": "Rohen Varik",
+    "image": "https://img.freepik.com/premium-photo/friendly-male-doctor-with-beard-glasses-orange-background_1372742-5639.jpg",
+    "year_exp": 14,
+    "clinic_name": "HormoCare Specialty Center",
+    "clinic_location": "98 Gland Avenue, EndoSquare, Tower 2, Straven",
+    "days": ["Monday", "Tuesday", "Wednesday", "Friday"],
+    "timings": "9:00 AM - 12:00 PM",
+    "specialization": "Endocrinologist",
+    "clinic_charge": 520.0,
+    "mobile": "9021348795"
+  },
+  {
+    "name": "Meem Ferez",
+    "image": "https://img.freepik.com/premium-photo/3d-render-man-doctor-avatar-round-sticker-with-cartoon-character-face-user-id-thumbnail-modern_1181551-95.jpg",
+    "year_exp": 6,
+    "clinic_name": "ThyroWell EndoClinic",
+    "clinic_location": "47 Pineway Circle, Level 4, EquaMed Complex, Halvren",
+    "days": ["Monday", "Tuesday", "Friday", "Sunday"],
+    "timings": "11:00 AM - 1:30 PM",
+    "specialization": "Endocrinologist",
+    "clinic_charge": 395.0,
+    "mobile": "7613908420"
+  },
+
+  {
+    "name": "Elenora Vast",
+    "image": "https://img.freepik.com/free-photo/portrait-3d-male-doctor_23-2151107071.jpg",
+    "year_exp": 12,
+    "clinic_name": "ClearVision Eye Centre",
+    "clinic_location": "40 Optica Lane, Visionary Heights, Floor 1, Zefrin",
+    "days": ["Monday", "Tuesday", "Wednesday", "Saturday"],
+    "timings": "10:00 AM - 12:30 PM",
+    "specialization": "Ophthalmologist",
+    "clinic_charge": 470.0,
+    "mobile": "8012354792"
+  },
+  {
+    "name": "Kael Rindor",
+    "image": "https://img.freepik.com/premium-vector/microbiologist-vector-character-illustration-flat-style_1033579-58164.jpg",
+    "year_exp": 5,
+    "clinic_name": "OcuCare Eye Hospital",
+    "clinic_location": "64 Lens Crescent, Mediplex Tower A, Norwin",
+    "days": ["Tuesday", "Thursday", "Friday"],
+    "timings": "9:00 AM - 1:00 PM",
+    "specialization": "Ophthalmologist",
+    "clinic_charge": 315.0,
+    "mobile": "7893126045"
+  },
+
+  {
+    "name": "Anny Vos",
+    "image": "https://img.freepik.com/free-photo/rendering-anime-doctor-job_23-2151151787.jpg",
+    "year_exp": 4,
+    "clinic_name": "WellRoot Family Health",
+    "clinic_location": "58 Maple Row, Ground Floor, Unity Health Hub, Serentia",
+    "days": ["Monday", "Wednesday", "Saturday", "Sunday"],
+    "timings": "9:00 AM - 1:00 PM",
+    "specialization": "Family Physician",
+    "clinic_charge": 175.0,
+    "mobile": "8821347651"
+  }
+]
